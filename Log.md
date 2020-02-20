@@ -8,3 +8,7 @@
 
 ## 30 januari 2020
 ### Skapade mapp-struktur och fixade registrering, påbörjade inloggning. Av någon anledning fungerar inte inloggning.
+
+
+## 20 Februari 2020
+### Fixade inloggning, skapade användarroller, började skriva om DB-relaterad kod enligt WVC-standard.
