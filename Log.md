@@ -15,3 +15,6 @@
 
 ## 27 Februari 2020
 ### Grund lagd för admin-privilegier, skapade filer för tänkta sidor enligt restful-routes, bugtestade och fixade login, påbörjade funktioner och rudimentärt gränssnitt för skapandet av card_templates.
+
+## 5 Mars 2020
+### Arbetade med funktioner för att lägga till card_template och card i databasen. Fick problem med SQL-syntax. 
